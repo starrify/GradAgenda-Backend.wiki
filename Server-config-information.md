@@ -33,3 +33,4 @@ reference: https://docs.djangoproject.com/en/dev/topics/install/
 
 * server config
   * run development server: `python manage.py runserver 8000`
+  * currently the server is running under a screen, please use `screen -ls` and `screen -r [screen_id]` to open the screen
