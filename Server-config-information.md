@@ -28,12 +28,9 @@ reference: https://docs.djangoproject.com/en/dev/topics/install/
   * rest_framework(http://www.django-rest-framework.org/) is installed using `pip install djangorestframework`
   * MySQLdb(http://mysql-python.sourceforge.net/) is installed using `sudo apt-get install python-mysqldb`
 * database config
-  * Attemp to run `python manage.py syncdb"
-  * Error:
-`
-File "/home/agenda/GradAgenda-Backend/code/backend/univinfo/models.py", line 8, in University
-  semester = models.ManyToManyField(Semester)
-NameError: name 'Semester' is not defined
-`
+  * successful by running `python manage.py syncdb`
+  * super user? Username: agenda, pw: backend_2014
+  
+
 * server config
   * TODO: @lightxu
