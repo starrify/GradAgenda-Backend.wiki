@@ -30,7 +30,6 @@ reference: https://docs.djangoproject.com/en/dev/topics/install/
 * database config
   * successful by running `python manage.py syncdb`
   * super user? Username: agenda, pw: backend_2014
-  
 
 * server config
-  * TODO: @lightxu
+  * run development server: `python manage.py runserver 8000`
