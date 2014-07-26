@@ -25,8 +25,15 @@ reference: https://docs.djangoproject.com/en/dev/topics/install/
   * in /etc/apache2/apache2.conf `LoadModule wsgi_module /usr/lib/apache2/modules/mod_wsgi.so`
 * django
   * django is installed using `pip install Django`
-  * rest_framework is installed using `pip install djangorestframework`
+  * rest_framework(http://www.django-rest-framework.org/) is installed using `pip install djangorestframework`
+  * MySQLdb(http://mysql-python.sourceforge.net/) is installed using `sudo apt-get install python-mysqldb`
 * database config
-  * TODO: @yangji9181 
+  * Attemp to run `python manage.py syncdb"
+  * Error:
+`
+File "/home/agenda/GradAgenda-Backend/code/backend/univinfo/models.py", line 8, in University
+  semester = models.ManyToManyField(Semester)
+NameError: name 'Semester' is not defined
+`
 * server config
   * TODO: @lightxu
