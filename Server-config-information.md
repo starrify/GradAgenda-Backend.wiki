@@ -25,6 +25,7 @@ reference: https://docs.djangoproject.com/en/dev/topics/install/
   * in /etc/apache2/apache2.conf `LoadModule wsgi_module /usr/lib/apache2/modules/mod_wsgi.so`
 * django
   * django is installed using `pip install Django`
+  * rest_framework is installed using `pip install djangorestframework`
 * database config
   * TODO: @yangji9181 
 * server config
